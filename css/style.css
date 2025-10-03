@@ -1,0 +1,466 @@
+ body {
+      font-family: 'Afacad', sans-serif;
+    }
+
+    .custom-navbar {
+      background-color: #032030;
+      padding: 10px 20px;
+    }
+
+    .navbar-brand img {
+      height: 40px;
+    }
+
+    .nav-link {
+      color: white;
+      position: relative;
+      padding: 8px 12px;
+    }
+
+    .nav-link.active,
+    .nav-link:hover {
+      color: #FFA02D;
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 2px;
+      background-color: #FFA02D;
+      bottom: 0;
+      left: 0;
+    }
+
+    .btn-login {
+      background-color: #FFA02D;
+      color: #000;
+      font-weight: bold;
+      border-radius: 20px;
+      padding: 5px 20px;
+      border: none;
+    }
+
+    .icon-btn {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 18px;
+      margin-right: 10px;
+    }
+
+    @media (max-width: 991px) {
+      .icon-btn {
+        margin: 10px 0;
+      }
+    }
+
+
+    .hero-section {
+  background-color: #f8f9fa;
+  font-family: 'Afacad', sans-serif;
+  position: relative;
+}
+
+.brand-text {
+  color: #704116;
+  font-weight: bold;
+}
+
+.welcome-text {
+  color: #444;
+  margin-bottom: 0;
+}
+
+.offer-heading {
+  color: #001f30;
+  font-weight: bold;
+}
+
+.date-box {
+  background-color: #001f30;
+  color: white;
+  display: inline-block;
+  padding: 8px 20px;
+  font-weight: 500;
+}
+
+.availability {
+  color: #001f30;
+  font-weight: bold;
+}
+
+.view-more-btn {
+  background-color: #FFA02D;
+  color: #000;
+  font-weight: bold;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 20px;
+}
+
+.pretty-badge {
+  bottom: 20px;
+  left: 20px;
+  background: #001f30;
+  color: white;
+  border: 3px solid #FFA02D;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 10px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-strip {
+  background-color: #001f30;
+}
+
+
+.trending-products {
+  background-color: #FFA02D;
+  font-family: 'Afacad', sans-serif;
+  border-top: 5px solid #001f30;
+  border-bottom: 5px solid #001f30;
+}
+.trending-products h4 {
+  color: #000;
+}
+
+.product-card {
+  background: #fff;
+  padding: 5px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.info-bar {
+  background-color: #f8f9fa;
+  font-family: 'Afacad', sans-serif;
+  color: #001f30;
+}
+
+.info-icon {
+  width: 40px;
+  height: auto;
+}
+
+.exclusive-products {
+  background-color: #032235; /* Dark Blue BG */
+  font-family: 'Afacad', sans-serif;
+}
+
+.exclusive-products h4 {
+  color: #000;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.faq-section {
+  background-color: #f8f9fb;
+  font-family: 'Afacad', sans-serif;
+  color: #000;
+}
+
+.faq-item h6 {
+  margin-bottom: 5px;
+}
+
+.faq-item p {
+  margin-bottom: 0;
+  color: #333;
+}
+
+.brands-newsletter {
+  background-color: #f9f9f9;
+  font-family: 'Afacad', sans-serif;
+}
+
+.subscribe-btn {
+  background-color: #FFA02D;
+  color: white;
+  border: none;
+  font-weight: bold;
+  padding: 6px 20px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.subscribe-btn:hover {
+  background-color: #e48d22;
+}
+
+.footer {
+  background-color: #062b44;
+  font-family: 'Afacad', sans-serif;
+}
+
+.footer h6 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer-link {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.footer-icon {
+  font-size: 18px;
+  color: #fff;
+  margin-right: 10px;
+}
+
+.footer-icon:hover {
+  color: #FFA02D;
+}
+
+/* about us page*/
+
+.about-box {
+  background: linear-gradient(to right, #b9daeb, #012133);
+  border-radius: 12px;
+  font-family: 'Afacad', sans-serif;
+}
+
+.about-box p {
+  margin-bottom: 0;
+  color: white;
+}
+
+.who-we-are-box {
+  background: linear-gradient(to right, #012133, #b9daeb);
+  font-family: 'Afacad', sans-serif;
+  color: white;
+  border: 1px solid #FFA02D;
+}
+
+.what-we-do-box {
+  background: linear-gradient(to right, #b9daeb, #012133);
+  font-family: 'Afacad', sans-serif;
+  color: white;
+  border-radius: 12px;
+}
+.what-we-do-box ul {
+  list-style-type: disc;
+}
+
+.why-choose-box {
+  background: linear-gradient(to right, #012133, #b9daeb);
+  font-family: 'Afacad', sans-serif;
+  color: white;
+  border-radius: 12px;
+}
+.why-choose-box p {
+  margin-bottom: 1rem;
+}
+
+.mission-box {
+  background: linear-gradient(to right, #b9daeb, #012133);
+  font-family: 'Afacad', sans-serif;
+  color: white;
+  border-radius: 12px;
+}
+.mission-box p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* shop page */
+.category-box {
+  background-color: #002d4f;
+  border-radius: 15px;
+}
+
+.category-box img {
+  max-height: 120px;
+  object-fit: contain;
+}
+
+.product-box {
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.product-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-box img {
+  max-height: 120px;
+  object-fit: contain;
+}
+
+/* blog page */
+.blog-section {
+  background-color: #f9f9f9;
+  font-family: 'Afacad', sans-serif;
+  }
+
+.blog-image-box {
+  background-color: #012941;
+  border-radius: 15px;
+}
+
+.blog-points-section {
+  font-family: 'Afacad', sans-serif;
+  background-color: #f9f9f9;
+  color: #000;
+}
+
+.blog-point h6 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.blog-point p {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.whats-next-section {
+  background-color: #f9f9f9;
+  font-family: 'Afacad', sans-serif;
+  color: #000;
+}
+
+.image-box {
+  position: relative;
+  background-color: #042D46; /* Dark blue background */
+  border-radius: 0 1.5rem 1.5rem 0;
+  padding: 10px;
+}
+
+.rounded-custom {
+  border-radius: 0 1rem 1rem 0;
+  max-width: 100%;
+  height: auto;
+}
+
+/*contact page*/
+.contact-section {
+  font-family: 'Afacad', sans-serif;
+  background-color: #f5f5f5;
+}
+
+.contact-box {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.submit-btn {
+  background-color: #FFA02D;
+  color: #000;
+  font-weight: 500;
+  border-radius: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #e58f20;
+}
+
+.image-container img {
+  background: linear-gradient(to bottom, #FFCA65, #B88408);
+  padding: 10px;
+  border-radius: 20px;
+  width: 400px;
+}
+
+.footer-contacts {
+  background-color: #f8f8f8;
+  font-family: 'Afacad', sans-serif;
+  color: #1c1c1c;
+  font-size: 14px;
+}
+.footer-contacts h6 {
+  font-size: 14px;
+}
+
+/*login*/
+.login-section {
+  background-color: #f8f8f8;
+  font-family: 'Afacad', sans-serif;
+  padding: 30px 0;
+}
+.login-section .form-control {
+  border-radius: 6px;
+  height: 40px;
+}
+.login-section .btn-warning {
+  background-color: #fcd875;
+  border: none;
+  border-radius: 20px;
+}
+.login-section .btn-outline-secondary {
+  border-radius: 20px;
+  font-size: 14px;
+}
+.login-image {
+  position: relative;
+}
+.login-caption {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #000;
+}
+
+.signup-section {
+  background-color: #f8f8f8;
+  font-family: 'Afacad', sans-serif;
+  padding: 30px 0;
+}
+.signup-section .form-control {
+  border-radius: 6px;
+  height: 40px;
+}
+.signup-section .btn-warning {
+  background-color: #fcd875;
+  border: none;
+  border-radius: 20px;
+  color: #000;
+}
+.signup-section .btn-outline-secondary {
+  border-radius: 20px;
+  font-size: 14px;
+}
+.signup-image {
+  position: relative;
+}
+.signup-caption {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #000;
+}
